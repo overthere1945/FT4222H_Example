@@ -1,0 +1,82 @@
+// SPI format
+// command_name, device_name, line_mode, cs_num, single_write_hex, multi_write_hex, read_len
+// SPI NoProtocol Test
+NoProtocolTest1_WriteReq, SPIM, single,0, 11 22, ,0
+NoProtocolTest1_WriteReq, SPIS, single,0, , ,2
+NoProtocolTest2_ReadReq, SPIM, single,0, , ,16
+NoProtocolTest2_ReadReq, SPIS, single,0, AA BB CC, ,0
+// SPI Protocol Test
+ProtocolTest1_WriteReq, SPIM, single,0, 11 22, ,0
+ProtocolTest2_ReadReq, SPIM, single,0, , ,16
+ProtocolTest1_WriteReq, SPIS, single,0, , ,3
+ProtocolTest2_ReadReq, SPIS, single,0, AA BB CC, ,3
+ProtocolTest2_ReadReq1, SPIS, single,0, , ,3
+// SPI FLASH, MXIC MX25R, Winbond W25QX
+MxicDevicIdRead, SPIM, single,0, 9F, ,3 //flash id MX25R-512K C22813
+MxicReadStatus, SPIM, single,0, 05, ,1
+MxicReadConfig, SPIM, single,0,15, ,2
+MxicByteRead, SPIM, single,0, 03 00 00 00 , ,1
+MxicFastRead, SPIM, single,0, 0b 00 00 00 FF, ,16
+MxicFastDualRead, SPIM, dual,0, 3B 00 00 00 FF, ,16
+MxicFastQuadRead, SPIM, quad,0, 6B 00 00 00 FF, ,16
+MxicFastDIORead, SPIM, dual,0, BB, 00 00 00 FF,16
+MxicFastQIORead, SPIM, quad,0, EB, 00 00 00 FF FF FF,16
+MxicWriteDisable, SPIM, single,0, 04, ,0
+MxicWriteEnable, SPIM, single,0, 06, ,0
+MxicEraseSector, SPIM, single,0, 20 00 00 00, ,0
+MxicEraseChip, SPIM, single,0,60, ,0
+// SPI LSM6DS3, mode 3, Max 10MHz(ex: div512, 24MHz), read command need add 0x80
+LSM6DWhoAmI, SPIM, single, 0, 8F, , 1 //LSM6DS3:0x69, 0x0F+0x80(read)
+//LSM6DStatus, SPIM, single, 0, 9E, , 1 //data available, bit2: Temperature(T), bit1: Gyroscope(G), bit0: Accelerometer(XL), 0x1E+0x80(read)
+//LSM6DEnableXL, SPIM, single, 0, 10 10, , 0
+//LSM6DDisableXL, SPIM, single, 0, 10 00, , 0
+LSM6DEnableG, SPIM, single, 0, 11 10, , 0
+//LSM6DDisableG, SPIM, single, 0, 11 00, , 0
+//LSM6DOutTemp, SPIM, single, 0, A0, , 2
+//LSM6DOutG_XLH, SPIM, single, 0, A2, , 2
+//LSM6DOutG_YLH, SPIM, single, 0, A4, , 2
+LSM6DOutG_ZLH, SPIM, single, 0, A6, , 2
+//LSM6DOutXL_XLH, SPIM, single, 0, A8, , 2
+//LSM6DOutXL_YLH, SPIM, single, 0, AA, , 2
+//LSM6DOutXL_ZLH, SPIM, single, 0, AC, , 2
+
+
+// I2C format
+// command_name, device_name, addr, write, read
+// I2C Slave Test
+SlaveTest1_MWrite_SRead, I2CM, 5A, 12 34 56 78,0
+SlaveTest1_MWrite_SRead, I2CS, , ,4
+SlaveTest2_MRead_SWrite, I2CM, 5A, ,3
+SlaveTest2_MRead_SWrite, I2CS, , AA BB CC,0
+// I2C EEPROM
+EEPROMAddrRead, I2CM,50,0,64
+EEPROMRandomRead, I2CM,50, ,64
+EEPROMBtyeWrite, I2CM,50, 0 30,0
+// I2C BMP280, Addr:0x76
+BMP280SetPowerOn, I2CM, 76, F4 27, 0
+BMP280ReadId, I2CM, 76, D0, 1
+//BMP280SetReset, I2CM, 76, E0, 1
+BMP280GetStatus, I2CM, 76, F3, 1
+//BMP280GetCtrlMeas, I2CM, 76, F4, 1
+//BMP280GetConfig, I2CM, 76, F5, 1
+//BMP280GetPressMSB, I2CM, 76, F7, 1
+//BMP280GetPressLSB, I2CM, 76, F8, 1
+//BMP280GetPressXLSB, I2CM, 76, F9, 1
+//BMP280GetTempMSB, I2CM, 76, FA, 1
+//BMP280GetTempLSB, I2CM, 76, FB, 1
+//BMP280GetTempXLSB, I2CM, 76, FC, 1
+//BMP280GetCalib0025, I2CM, 76, 88, 26
+// I2C LSM6DS3, Addr:0x6A
+LSM6DWhoAmI, I2CM, 6A, 0F, 1 //LSM6DS3:0x69
+//LSM6DStatus, I2CM, 6A, 1E, 1 //data available, bit2: Temperature(T), bit1: Gyroscope(G), bit0: Accelerometer(XL)
+LSM6DEnableXL, I2CM, 6A, 10 10, 0
+//LSM6DDisableXL, I2CM, 6A, 10 00, 0
+//LSM6DEnableG, I2CM, 6A, 11 10, 0
+//LSM6DDisableG, I2CM, 6A, 11 00, 0
+//LSM6DOutTemp, I2CM, 6A, 20, 2
+//LSM6DOutG_XLH, I2CM, 6A, 22, 2
+//LSM6DOutG_YLH, I2CM, 6A, 24, 2
+//LSM6DOutG_ZLH, I2CM, 6A, 26, 2
+LSM6DOutXL_XLH, I2CM, 6A, 28, 2
+//LSM6DOutXL_YLH, I2CM, 6A, 2A, 2
+//LSM6DOutXL_ZLH, I2CM, 6A, 2C, 2

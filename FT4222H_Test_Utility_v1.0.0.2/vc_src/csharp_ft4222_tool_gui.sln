@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "csharp_ft4222_tool_gui", "csharp_ft4222_tool_gui.csproj", "{5045AC25-97BC-42C1-AAAF-57652912CC84}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5045AC25-97BC-42C1-AAAF-57652912CC84}.Debug|x64.ActiveCfg = Debug|x64
+		{5045AC25-97BC-42C1-AAAF-57652912CC84}.Debug|x64.Build.0 = Debug|x64
+		{5045AC25-97BC-42C1-AAAF-57652912CC84}.Release|x64.ActiveCfg = Release|x64
+		{5045AC25-97BC-42C1-AAAF-57652912CC84}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0987F40-28D6-4546-986C-7320FAF6F9B5}
+	EndGlobalSection
+EndGlobal
