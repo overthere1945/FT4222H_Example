@@ -1,0 +1,17 @@
+검증일: 2026-05-05
+
+수정 요약:
+- HimaxImageConverter.NormalizeJpegForFile() 추가
+- Viewer Decode와 JPEG 파일 저장이 동일한 보정 Byte를 사용하도록 MainForm.DisplayFrame() 수정
+- SPI Payload 앞의 dummy byte(예: 00 FF D8...)와 뒤쪽 padding을 제거하여 .jpg 저장
+- 수정 주석: change(add)-hyungchul-20260505-0135
+
+검증 항목:
+1. C# 파일 brace balance 검증: PASS
+2. HimaxDspFt4222Viewer.csproj XML parse 검증: PASS
+3. NormalizeJpegForFile / FindLastMarker / 저장 경로 호출부 존재 확인: PASS
+4. FULL_SOURCE_CODE.md 재생성: PASS
+
+제한 사항:
+- 현재 환경에는 Visual Studio 2017/MSBuild 및 실제 FT4222H/HimaxDSP 하드웨어가 없어 실제 빌드와 장치 통신 검증은 수행하지 못했습니다.
+- 형철님 PC에서 x64 빌드 후 실제 저장 JPG의 첫 2Byte가 FF D8인지, 마지막 유효 Marker가 FF D9인지 확인 바랍니다.

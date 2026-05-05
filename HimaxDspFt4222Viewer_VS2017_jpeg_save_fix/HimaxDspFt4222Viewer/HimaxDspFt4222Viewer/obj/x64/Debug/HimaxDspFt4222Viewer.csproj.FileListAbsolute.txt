@@ -1,0 +1,7 @@
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\bin\x64\Debug\HimaxDspFt4222Viewer.exe.config
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\bin\x64\Debug\HimaxDspFt4222Viewer.exe
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\bin\x64\Debug\HimaxDspFt4222Viewer.pdb
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\obj\x64\Debug\HimaxDspFt4222Viewer.csprojAssemblyReference.cache
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\obj\x64\Debug\HimaxDspFt4222Viewer.csproj.CoreCompileInputs.cache
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\obj\x64\Debug\HimaxDspFt4222Viewer.exe
+C:\Users\aninl\Downloads\HimaxDspFt4222Viewer_VS2017_jpeg_save_fix\HimaxDspFt4222Viewer\HimaxDspFt4222Viewer\obj\x64\Debug\HimaxDspFt4222Viewer.pdb
